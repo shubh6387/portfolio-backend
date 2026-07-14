@@ -1,0 +1,114 @@
+{
+  "profile": {
+    "name": "Shubham Tiwari",
+    "title": "Software Developer",
+    "email": "shubhamknp74@gmail.com",
+    "phone": "+91-6387660681",
+    "linkedin": "https://www.linkedin.com/in/shubham-tiwari-317456202/",
+    "github": "https://github.com/shubh6387",
+    "summary": "With 4 years of experience, I seek to be associated with a progressive organization that provides scope to apply my knowledge and skills for organizational development and excellence.",
+    "resumeUrl": "/assets/Shubham_Tiwari_Resume.pdf"
+  },
+  "skills": {
+    "languages": ["JavaScript", "TypeScript", "HTML", "CSS"],
+    "frontend": ["Angular", "Angular Material", "RxJS", "NgRx", "Bootstrap", "Highcharts", "Leaflet"],
+    "backend": ["Node.js", "Express.js", "RESTful APIs", "Swagger", "OAuth2/JWT"],
+    "databases": ["MongoDB", "DynamoDB", "PostgreSQL"],
+    "tools": ["AWS Lambda", "GIT", "Postman", "JIRA", "Agile/Scrum", "Debugging", "Unit Testing", "Problem-solving"]
+  },
+  "experience": [
+    {
+      "company": "AKAL INFORMATION SYSTEMS LTD",
+      "role": "Software Developer",
+      "duration": "FEB 2024 - PRESENT",
+      "projects": [
+        {
+          "name": "Tankha Pay",
+          "url": "https://www.tankhapay.com",
+          "description": "TankhaPay is a cloud-based HR solution that seamlessly manages employee onboarding, payroll, attendance, social security, and compliances.",
+          "technologies": ["Angular", "Node.js", "PostgreSQL"],
+          "responsibilities": [
+            "Developed the Recruitment Module enabling HR teams to create dynamic drag-and-drop templates for documents like offer letters, relieving letters, and appointment letters.",
+            "Developed RESTful APIs using Node.js for handling the end-to-end recruitment workflow, including offer management and candidate responses.",
+            "Created UI layouts and integrated frontend components with backend APIs, ensuring real-time data flow and reactive user actions.",
+            "Wrote optimized SQL queries in PostgreSQL to manage recruitment data and improve application database response performance."
+          ]
+        },
+        {
+          "name": "EXPOBAZAAR.COM & TICA.NL",
+          "url": "https://www.expobazaar.com",
+          "description": "B2B e-commerce global platform for the Indian Home & Hospitality sector, covering Home Decor, Furniture, Kitchen & Dining, Furnishing, Jewellery, etc.",
+          "technologies": ["Angular", "Node.js", "AWS Lambda", "DynamoDB"],
+          "responsibilities": [
+            "Developed and implemented new interactive modules on the e-commerce platform's frontend using Angular.",
+            "Designed and implemented new APIs to enable communication between frontend components and backend systems.",
+            "Optimized complete backend APIs and database queries to reduce overall page load times.",
+            "Conducted comprehensive unit testing and integrated frontend and backend components.",
+            "Debugged and resolved critical issues in the existing legacy codebase."
+          ]
+        }
+      ]
+    },
+    {
+      "company": "JCENTRIX PRIVATE LIMITED",
+      "role": "Software Developer (Noida)",
+      "duration": "MAY 2023 - DEC 2023",
+      "projects": [
+        {
+          "name": "Claim Management System",
+          "description": "Web-based portal designed for automotive dealerships and repair shops to search vehicle information and initiate claims based on warranty coverage.",
+          "technologies": ["Angular", "Node.js", "MongoDB"],
+          "responsibilities": [
+            "Worked as an Angular developer, responsible for creating and refactoring frontend modules in the web application.",
+            "Enhanced user experience with intuitive UI/UX designs, leveraging Angular Material and custom styling libraries.",
+            "Conducted thorough code reviews, optimized app performance, and ensured application responsiveness across multiple devices."
+          ]
+        },
+        {
+          "name": "Hindbuzz News Portal",
+          "description": "A dynamic news portal allowing users to explore various news categories and read articles.",
+          "technologies": ["Angular", "Node.js", "MongoDB", "Bootstrap", "HTML", "CSS"],
+          "responsibilities": [
+            "Developed and maintained a dynamic news portal, ensuring an intuitive and seamless browsing experience.",
+            "Designed and implemented responsive interfaces using Angular and Bootstrap, ensuring compatibility across devices and browsers.",
+            "Built modular and reusable Angular components to display news articles, categories, and multimedia content effectively."
+          ]
+        }
+      ]
+    },
+    {
+      "company": "SRMAK TECHNOLOGICAL SYSTEM PRIVATE LIMITED",
+      "role": "Software Developer (Lucknow)",
+      "duration": "DEC 2021 - MAY 2023",
+      "projects": [
+        {
+          "name": "Employee Management System",
+          "url": "https://hrmking.com/",
+          "description": "Human Resources Management (HRM) system designed to help employers manage profiles, time tracking, training, development tracking, performance, and reporting.",
+          "technologies": ["Angular", "Node.js", "MongoDB", "Express.js"],
+          "responsibilities": [
+            "Developed and implemented a comprehensive HRM system using the MEAN stack to streamline workforce management workflows.",
+            "Delivered customizable reporting and data analytics modules to assist in informed decision-making for HR processes.",
+            "Ensured seamless integration and page responsiveness for an efficient user experience across devices."
+          ]
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Technology (Computer Science & Engineering)",
+      "institution": "Maharana Pratap College of Engineering",
+      "duration": "2017 - 2021"
+    },
+    {
+      "degree": "Intermediate",
+      "institution": "SVN INTER COLLEGE KALAN SULTANPUR",
+      "duration": "2014 - 2015"
+    }
+  ],
+  "achievements": [
+    "Angular Certificate (Hacker Rank)",
+    "JavaScript Certificate (Hacker Rank)"
+  ]
+}
